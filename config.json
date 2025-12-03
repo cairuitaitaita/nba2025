@@ -1,0 +1,15 @@
+{
+  "refresh_seconds": 3,
+  "only_quarters": [4],
+  "max_minutes_left": 8,
+  "watch_players": ["詹姆斯","库里","东契奇","约基奇","杜兰特","里夫斯","塔图姆","布伦森","爱德华兹","西亚卡姆","保罗","萨博尼斯","恩比德","字母哥","莫兰特","特雷·杨","米切尔","福克斯","兰德尔","马克西","巴特勒","锡安","杰伦·格林","浓眉","唐斯","布克","哈利伯顿","亚历山大"],
+  "alerts": {
+    "三分铁": {"enabled": true, "min_attempts": 22, "max_made": 9},
+    "垃圾时间": {"enabled": true, "max_minutes": 6, "min_diff": 17},
+    "球员得分": {"enabled": true, "points": [28,29,30,38,39,40,48,49,50], "min_minutes": 4},
+    "球员篮板": {"enabled": true, "rebounds": [17,18,19,20], "min_minutes": 5}
+  },
+  "crown_domain": "hga030.com",
+  "show_demo": true,
+  "wechat_sendkey": "SCT250770Txxxxxxxxxxxxxxxxxxxxxxxx"
+}
